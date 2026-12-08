@@ -4,6 +4,12 @@
   <link href="https://Qunoot-Abdulla.github.io/Blog/feed.xml" rel="self"/>
   <link href="https://Qunoot-Abdulla.github.io/Blog/"/>
   <id>https://Qunoot-Abdulla.github.io/Blog/</id>
-  <updated>2026-12-08T15:53:05.418843+00:00</updated>
-
+  <updated>2026-12-08T00:00:00+00:00</updated>
+    <entry>
+      <title>A Notebook</title>
+      <link href="https://Qunoot-Abdulla.github.io/Blog/posts/a-notebook.html"/>
+      <id>https://Qunoot-Abdulla.github.io/Blog/posts/a-notebook.html</id>
+      <updated>2026-12-08T00:00:00+00:00</updated>
+      <summary>I made this site out of curiosity, to see if I could have my own blog without sign-ins, paying for a domain, or running a full backend.      I want to treat it like a notebook. A place to write down what I&#39;m exploring. I hope it ends up useful to anyone passing through.</summary>
+    </entry>
 </feed>
