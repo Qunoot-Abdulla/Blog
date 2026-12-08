@@ -8,8 +8,8 @@ Live: https://qunoot-abdulla.github.io/Blog/
 
 Local tools (not published, gitignored):
 
-- `generator.html` — write posts in the browser
-- `publish-helper.py` — commits, rebases, pushes on request
+- `generator.html` - write posts in the browser
+- `publish-helper.py` - commits, rebases, pushes on request
 
 Three terminals at the repo root:
 
