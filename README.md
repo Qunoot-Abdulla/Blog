@@ -47,3 +47,6 @@ analytics, monetization, or newsletter. This is a blog. It serves HTML.
 - Conflict from editing elsewhere? Helper aborts its rebase cleanly.
   Resolve with `git pull --rebase` in a terminal, then push.
 - Lost `posts.js`? Every entry is in `posts/*.html`; rebuild by hand if needed.
+- Deleted a post by accident? `git log -- posts/<slug>.html` finds the last commit
+  that touched it; `git checkout <commit>^ -- posts/<slug>.html` restores the file.
+  Re-run the generator with the same title to re-add the manifest entry.
