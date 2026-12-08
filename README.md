@@ -2,7 +2,7 @@
 
 Personal blog. Static HTML on GitHub Pages.
 
-Live: https://USERNAME.github.io/Blog.github.io/
+Live: https://qunoot-abdulla.github.io/Blog/
 
 ## Publishing
 
