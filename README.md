@@ -29,7 +29,7 @@ alignment, lists, indent, link, image upload, undo/redo. Ctrl+B/I/U/K
 work as expected. Ctrl+S publishes.
 
 Title and body are both contenteditable. Formatting applies to whatever
-text you select — including the title. The title's plain text becomes
+text you select - including the title. The title's plain text becomes
 the slug; the styled version is stored as `title_html` in the manifest
 and rendered on the published page.
 
@@ -41,13 +41,13 @@ Drafts, pins, and tags are toggles on the posting screen. Drafts are
 written but not listed on the index or in the feed.
 
 The sidebar lists every post with search and tag filtering. It shows
-"Orphan" for `posts/*.html` files that no longer have a manifest entry —
+"Orphan" for `posts/*.html` files that no longer have a manifest entry -
 you can delete those directly.
 
 ## Files
 
     generator.py       the tool (local only, gitignored)
-    posts.js           manifest — source of truth for the index
+    posts.js           manifest - source of truth for the index
     index.html         generated, do not hand-edit
     style.css          bootstrapped once if missing, then yours
     feed.xml           generated when SITE_URL is known
@@ -56,7 +56,7 @@ you can delete those directly.
     static/<file>      uploaded images
 
 `posts.js` and `posts/*.body.html` are written by the editor. Do not
-edit them by hand if you plan to keep using the editor — the next
+edit them by hand if you plan to keep using the editor - the next
 publish will overwrite them. To hand-edit a post, either edit it through
 the editor, or edit `posts/<slug>.html` directly and stop using the
 editor for that post.
@@ -78,7 +78,7 @@ which step failed and what `git` said. Fix and retry from a terminal:
 
     git add -A && git commit -m "..." && git push
 
-Auth must be cached — SSH key or `credential.helper`. The generator
+Auth must be cached - SSH key or `credential.helper`. The generator
 runs `git` in a subprocess with no TTY, so a prompt will hang and
 fail. Verify once in a plain terminal that `git pull --rebase` and
 `git push` succeed without prompting.
@@ -127,5 +127,5 @@ newsletter. No framework. No build step.
   `export const posts = [...];` with a trailing semicolon. Restore it
   from `git` if you broke it.
 - **Orphan in the sidebar.** A `posts/*.html` file exists with no
-  manifest entry. Click Delete — the file is removed and the deletion
+  manifest entry. Click Delete - the file is removed and the deletion
   pushed. No manifest change needed because there was no entry.
